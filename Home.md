@@ -1,4 +1,4 @@
-Welcome to the External-Tools-Model-Documentation wiki! 
+### Welcome to the External-Tools-Model-Documentation wiki! 
 
 Good to see that you found the Wiki. I hope that you can get the tool up and running to get your Power BI solutions documented. The solution is described in detail on my website in the blogpost that you can find [here](https://data-marc.com/2020/07/28/external-tools-document-your-power-bi-model/). 
 
