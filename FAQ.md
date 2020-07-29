@@ -1,5 +1,3 @@
-# FAQ
-
 Below I describe questions that were asked frequently and point you towards the possible things to fix it. If there is something new that is not listed below, kindly let me know. I'm happy to have a closer look at it and see how we can get it working! 
 
 ## The Document model button does not appear in Power BI Desktop
