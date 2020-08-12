@@ -1,1 +1,1 @@
-![FooterImage](https://dataandai.files.wordpress.com/2020/07/externaltools_featuredimage.png?w=900)
+_[Go back to Data-Marc.com for the full description about this External Tool. ](https://data-marc.com/model-documentator/)_
