@@ -1,1 +1,1 @@
-_[Go back to Data-Marc.com for the full description about this External Tool. ](https://data-marc.com/model-documentator/)_
+_[Go back to Data-Marc.com for the full description about this External Tool. ](https://data-marc.com/model-documenter/)_
