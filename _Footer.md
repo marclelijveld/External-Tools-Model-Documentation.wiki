@@ -1,0 +1,1 @@
+![FooterImage](https://dataandai.files.wordpress.com/2020/07/externaltools_featuredimage.png?w=900)
