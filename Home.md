@@ -1,4 +1,4 @@
-Welcome to the Power BI Model Documenter Wiki! 
+Welcome to the Power BI Model Documenter Wiki! Here you will find more information about this external tool, as well as an FAQ page to answer the most recurring questions and get you going. Please read along! 
 
 ## What is an external tool? 
 In the Power BI Desktop July 2020 release, the External Tools capability was released (in preview). With that 3rd party tooling integration is now possible. Tools such as ALM Toolkit, DAX Studio and Tabular Editor integrate nicely with Power BI Desktop and are capable of writing data in your Power BI model. External Tools capabilities are open source, so everyone can create his own tools to integrate with Power BI. Inspired by all the great content that was already created by others in the community. 
